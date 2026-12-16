@@ -2,84 +2,62 @@ function Experience() {
   return (
     <section className="experience section" id="experience">
       <div className="section-container">
-
-        {/* Section introduction */}
         <div className="section-heading">
-          <p className="section-label">EXPERIENCE</p>
-          <h2>Where I've gained practical experience.</h2>
+          <p className="section-label">04 — EXPERIENCE</p>
+          <h2>Learning through practical experience.</h2>
+          <p className="section-intro">
+            Applying my Computer Science background in a professional
+            working environment.
+          </p>
         </div>
 
         <div className="experience-list">
-
           <article className="experience-card">
             <div className="experience-date">
-              2026
+              <span>2026</span>
+              <span className="experience-dot" />
             </div>
 
             <div className="experience-content">
-              <h3>Software Development</h3>
-              <h4>Academic & Personal Projects</h4>
+              <span className="experience-type">WORK INTEGRATED LEARNING</span>
+
+              <h3>Work Integrated Learning</h3>
+
+              <h4>Transcend Corporate Advisors (Pty) Ltd</h4>
 
               <p>
-                Built and worked on software applications covering frontend
-                development, backend services, databases and system
-                integration.
+                Practical workplace experience focused on applying
+                academic knowledge, developing technical capabilities
+                and gaining exposure to professional project work.
               </p>
 
               <ul>
-                <li>Developed applications using React and JavaScript.</li>
                 <li>
-                  Built backend functionality using Node.js, Express.js
-                  and Java.
+                  Applied software development knowledge to practical
+                  system development activities.
                 </li>
                 <li>
-                  Worked with MySQL and PostgreSQL databases.
+                  Participated in the development and documentation
+                  of software solutions.
                 </li>
                 <li>
-                  Used Git and GitHub for source-code management.
+                  Strengthened problem-solving, technical communication
+                  and professional working skills.
+                </li>
+                <li>
+                  Gained exposure to software development workflows
+                  and collaborative project activities.
                 </li>
               </ul>
 
               <div className="experience-tags">
-                <span>React</span>
-                <span>JavaScript</span>
-                <span>Node.js</span>
-                <span>Java</span>
-                <span>SQL</span>
-                <span>Git</span>
-              </div>
-            </div>
-          </article>
-
-          <article className="experience-card">
-            <div className="experience-date">
-              2026
-            </div>
-
-            <div className="experience-content">
-              <h3>Technology & Development Programme</h3>
-              <h4>Practical Learning Experience</h4>
-
-              <p>
-                Gained practical exposure to professional development
-                environments while improving technical, problem-solving and
-                teamwork skills.
-              </p>
-
-              <ul>
-                <li>Worked on technical tasks and software projects.</li>
-                <li>Collaborated with others to solve development problems.</li>
-                <li>Applied programming knowledge to practical requirements.</li>
-              </ul>
-
-              <div className="experience-tags">
-                <span>Problem Solving</span>
-                <span>Teamwork</span>
                 <span>Software Development</span>
+                <span>System Analysis</span>
+                <span>Documentation</span>
+                <span>Problem Solving</span>
               </div>
             </div>
           </article>
-
         </div>
       </div>
     </section>

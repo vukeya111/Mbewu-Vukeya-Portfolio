@@ -1,69 +1,62 @@
 import { useState } from "react";
 
+const navigation = [
+  { label: "Home", href: "#home" },
+  { label: "About", href: "#about" },
+  { label: "Skills", href: "#skills" },
+  { label: "Projects", href: "#projects" },
+  { label: "Experience", href: "#experience" },
+  { label: "Education", href: "#education" },
+  { label: "Contact", href: "#contact" },
+];
+
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
-  // Close the mobile menu after selecting a section
-  const handleLinkClick = () => {
-    setMenuOpen(false);
-  };
+  const closeMenu = () => setMenuOpen(false);
 
   return (
-    <nav className="navbar">
+    <header className="navbar">
       <div className="navbar-container">
-
-        <a href="#home" className="logo">
-          Mbewu
+        <a href="#home" className="logo" onClick={closeMenu}>
+          M<span>.</span>Vukeya
         </a>
 
         <button
-          className="menu-toggle"
-          onClick={() => setMenuOpen(!menuOpen)}
-          aria-label="Toggle navigation menu"
+          type="button"
+          className={`menu-toggle ${menuOpen ? "active" : ""}`}
+          onClick={() => setMenuOpen((current) => !current)}
+          aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
+          aria-expanded={menuOpen}
+          aria-controls="primary-navigation"
         >
-          ☰
+          <span />
+          <span />
+          <span />
         </button>
 
-        <ul className={`nav-links ${menuOpen ? "active" : ""}`}>
-          <li>
-            <a href="#about" onClick={handleLinkClick}>
-              About
-            </a>
-          </li>
+        <nav aria-label="Main navigation">
+          <ul
+            id="primary-navigation"
+            className={`nav-links ${menuOpen ? "active" : ""}`}
+          >
+            {navigation.map((item) => (
+              <li key={item.label}>
+                <a href={item.href} onClick={closeMenu}>
+                  {item.label}
+                </a>
+              </li>
+            ))}
 
-          <li>
-            <a href="#skills" onClick={handleLinkClick}>
-              Skills
-            </a>
-          </li>
-
-          <li>
-            <a href="#education" onClick={handleLinkClick}>
-              Education
-            </a>
-          </li>
-
-          <li>
-            <a href="#projects" onClick={handleLinkClick}>
-              Projects
-            </a>
-          </li>
-
-          <li>
-            <a href="#experience" onClick={handleLinkClick}>
-              Experience
-            </a>
-          </li>
-
-          <li>
-            <a href="#contact" onClick={handleLinkClick}>
-              Contact
-            </a>
-          </li>
-        </ul>
-
+            <li className="nav-cta">
+              <a href="#contact" onClick={closeMenu}>
+                Let's Talk <span>↗</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
       </div>
-    </nav>
+    </header>
   );
 }
 

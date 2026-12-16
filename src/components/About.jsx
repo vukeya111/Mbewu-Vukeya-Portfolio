@@ -1,73 +1,115 @@
 function About() {
+  const highlights = [
+    {
+      number: "01",
+      title: "Education",
+      description: "Diploma in Computer Science",
+      detail: "Tshwane University of Technology · Completed 2026",
+    },
+    {
+      number: "02",
+      title: "Development",
+      description: "Full-Stack Application Development",
+      detail: "Building frontend interfaces, backend services and database-driven systems.",
+    },
+    {
+      number: "03",
+      title: "Professional Focus",
+      description: "Software Engineering",
+      detail: "Writing maintainable code and developing practical solutions to real problems.",
+    },
+  ];
+
   return (
     <section className="about section" id="about">
       <div className="section-container">
-
-        {/* Section introduction */}
-        <div className="section-heading">
-          <p className="section-label">ABOUT ME</p>
-          <h2>A developer focused on building practical solutions.</h2>
-        </div>
-
-        <div className="about-content">
-
-          {/* Main personal introduction */}
-          <div className="about-text">
-            <p>
-              I'm Mbewu Vukeya, a Computer Science graduate with a strong
-              interest in software development and technology.
-            </p>
-
-            <p>
-              I enjoy developing applications that solve practical problems,
-              from web applications and backend systems to database-driven
-              solutions.
-            </p>
-
-            <p>
-              My development experience includes React, JavaScript, Node.js,
-              Java, SQL, PostgreSQL and Git. I also enjoy learning new
-              technologies and applying them through personal and academic
-              projects.
-            </p>
-
-            <p>
-              I'm currently looking for an opportunity where I can contribute
-              to a development team, gain professional experience and continue
-              growing as a software developer.
-            </p>
+        <div className="about-top">
+          <div className="section-heading">
+            <p className="section-label">01 — ABOUT ME</p>
+            <h2>
+              Turning ideas into
+              <span> meaningful software.</span>
+            </h2>
           </div>
 
-          {/* Quick information cards */}
+          <p className="about-intro">
+            A Computer Science graduate with an interest in building
+            useful technology, solving problems and continuously
+            improving as a software developer.
+          </p>
+        </div>
+
+        <div className="about-layout">
+          <div className="about-main">
+            <span className="about-eyebrow">MY BACKGROUND</span>
+
+            <h3>
+              I enjoy building software that makes a difference.
+            </h3>
+
+            <div className="about-text">
+              <p>
+                I'm Mbewu Vukeya, a Computer Science graduate from
+                Tshwane University of Technology. My academic
+                background has equipped me with a foundation in
+                software development, programming, database
+                development and systems analysis.
+              </p>
+
+              <p>
+                I enjoy working across the software development
+                process, from designing user interfaces to building
+                backend functionality and working with databases.
+                I particularly enjoy turning requirements into
+                practical applications.
+              </p>
+
+              <p>
+                Through academic, personal and practical development
+                projects, I've worked with technologies including
+                React, JavaScript, Node.js, Java, PostgreSQL and MySQL.
+                Each project gives me an opportunity to strengthen
+                my technical skills and improve how I approach
+                software engineering.
+              </p>
+
+              <p>
+                I'm looking to grow within a professional development
+                environment where I can contribute, collaborate with
+                experienced developers and build software that solves
+                meaningful problems.
+              </p>
+            </div>
+
+            <a href="#projects" className="about-link">
+              Explore my projects <span>↗</span>
+            </a>
+          </div>
+
           <div className="about-highlights">
-
-            <div className="highlight-card">
-              <span>01</span>
-              <h3>Computer Science</h3>
-              <p>
-                Diploma-level background in software development,
-                programming and information technology.
-              </p>
+            <div className="about-highlights-header">
+              <span>PROFILE OVERVIEW</span>
+              <span className="about-indicator">●</span>
             </div>
 
-            <div className="highlight-card">
-              <span>02</span>
-              <h3>Full-Stack Development</h3>
-              <p>
-                Experience working across frontend interfaces, backend
-                services and databases.
-              </p>
-            </div>
+            {highlights.map((item) => (
+              <article className="about-highlight" key={item.number}>
+                <span className="highlight-number">{item.number}</span>
 
-            <div className="highlight-card">
-              <span>03</span>
-              <h3>Problem Solving</h3>
-              <p>
-                I enjoy turning real-world requirements into practical
-                software solutions.
-              </p>
-            </div>
+                <div>
+                  <span className="highlight-label">{item.title}</span>
+                  <h4>{item.description}</h4>
+                  <p>{item.detail}</p>
+                </div>
 
+                <span className="highlight-arrow">↗</span>
+              </article>
+            ))}
+
+            <div className="about-bottom-note">
+              <span className="note-line" />
+              <p>Curious by nature. Driven by problem-solving.</p>
+            </div>
           </div>
         </div>
       </div>
